@@ -40,7 +40,7 @@ challenges like missing data and multicollinearity to ensure the final model is 
 
 ## 📊 Data Visualization
 
-![Heatmap](https://raw.githubusercontent.com/berkyarar/WWII-Snowfall-Prediction/main/Figure_2.png)
+![Heatmap](Figure_2.png)
 
 ---
 📂 Data Source
